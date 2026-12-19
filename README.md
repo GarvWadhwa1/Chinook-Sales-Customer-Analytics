@@ -1,3 +1,6 @@
+<img width="1703" height="865" alt="01_executive_overview png" src="https://github.com/user-attachments/assets/5a7fc17f-1460-43cb-a739-4b9ab3842e91" />
+<img width="1701" height="883" alt="02_customers_and_markets png" src="https://github.com/user-attachments/assets/b00ad674-0916-4cf2-9ccb-78756ecb8e4e" />
+<img width="1705" height="886" alt="03_Products_and_catalogue png" src="https://github.com/user-attachments/assets/e74426db-5fbd-468e-bace-1075051dcceb" />
 # Chinook Music Store: Sales, Customer & Catalogue Analytics
 
 **Tools:** MySQL · Power BI (DAX)  
