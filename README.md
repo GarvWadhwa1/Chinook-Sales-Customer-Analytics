@@ -4,7 +4,7 @@
 # Chinook Music Store: Sales, Customer & Catalogue Analytics
 
 **Tools:** MySQL · Power BI (DAX)  
-**Dataset:** Chinook sample database (digital music store), 1 Jan 2021 to 22 Dec 2025
+**Dataset:** Chinook, an open-source digital music store database (1 Jan 2021 to 22 Dec 2025)
 
 ## Summary
 
