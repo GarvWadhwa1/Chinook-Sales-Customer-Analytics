@@ -1,6 +1,3 @@
-<img width="1703" height="865" alt="01_executive_overview png" src="https://github.com/user-attachments/assets/5a7fc17f-1460-43cb-a739-4b9ab3842e91" />
-<img width="1701" height="883" alt="02_customers_and_markets png" src="https://github.com/user-attachments/assets/b00ad674-0916-4cf2-9ccb-78756ecb8e4e" />
-<img width="1705" height="886" alt="03_Products_and_catalogue png" src="https://github.com/user-attachments/assets/e74426db-5fbd-468e-bace-1075051dcceb" />
 # Chinook Music Store: Sales, Customer & Catalogue Analytics
 
 **Tools:** MySQL · Power BI (DAX)  
@@ -13,13 +10,13 @@ Revenue is flat at about $450 to $480 a year ($2,328.60 in total). Existing cust
 ## Dashboard
 
 ### Page 1: Executive Overview
-![Executive Overview](screenshots/01_executive_overview.png)
+<img alt="Executive Overview page" src="https://github.com/user-attachments/assets/5a7fc17f-1460-43cb-a739-4b9ab3842e91" />
 
 ### Page 2: Customers & Markets
-![Customers & Markets](screenshots/02_customers_and_markets.png)
+<img alt="Customers and Markets page" src="https://github.com/user-attachments/assets/b00ad674-0916-4cf2-9ccb-78756ecb8e4e" />
 
 ### Page 3: Products & Catalogue
-![Products & Catalogue](screenshots/03_products_and_catalogue.png)
+<img alt="Products and Catalogue page" src="https://github.com/user-attachments/assets/e74426db-5fbd-468e-bace-1075051dcceb" />
 
 ## Business Questions
 
@@ -136,12 +133,8 @@ SQL used: joins, anti-joins, CTEs, subqueries, window functions (RANK, DENSE_RAN
 ├── data/
 │   ├── README.md
 │   └── Chinook_MySql.sql
-├── dashboard/
-│   └── chinook_dashboard.pbix
-└── screenshots/
-    ├── 01_executive_overview.png
-    ├── 02_customers_and_markets.png
-    └── 03_products_and_catalogue.png
+└── dashboard/
+    └── chinook_dashboard.pbix
 ```
 
 ## Author
